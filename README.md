@@ -1,7 +1,7 @@
 # Hi there, I'm Tahir! 👋
 
 ### 👨‍💻 Data Engineering Enthusiast | Python & SQL Developer
-### 👨🏻‍🎓 Software Engineering Student 
+### 👨🏻‍🎓 Software Engineering Student at Istanbul Health and Technology University
 
 I am a passionate explorer of data pipelines and scalable architectures. Currently focusing on building end-to-end data engineering projects and sharpening my algorithmic thinking.
 
